@@ -1,0 +1,44 @@
+{
+ "source": "https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/db/models.json",
+ "licence": "MPL-2.0",
+ "fr-en": {
+  "type": "base-memory",
+  "fichiers": {
+   "lexicalShortlist": {
+    "nom": "lex.50.50.fren.s2t.bin.gz",
+    "taille": 4824120,
+    "poids": 2649934
+   },
+   "model": {
+    "nom": "model.fren.intgemm.alphas.bin.gz",
+    "taille": 31561787,
+    "poids": 23175075
+   },
+   "vocab": {
+    "nom": "vocab.fren.spm.gz",
+    "taille": 814404,
+    "poids": 409706
+   }
+  }
+ },
+ "en-fr": {
+  "type": "base-memory",
+  "fichiers": {
+   "lexicalShortlist": {
+    "nom": "lex.50.50.enfr.s2t.bin.gz",
+    "taille": 4372936,
+    "poids": 2297334
+   },
+   "model": {
+    "nom": "model.enfr.intgemm.alphas.bin.gz",
+    "taille": 31561787,
+    "poids": 23045432
+   },
+   "vocab": {
+    "nom": "vocab.enfr.spm.gz",
+    "taille": 814404,
+    "poids": 409706
+   }
+  }
+ }
+}

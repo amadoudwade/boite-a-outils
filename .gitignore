@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+.env*
+.DS_Store
+# Modèles de traduction (50 Mo) : node outillage/modeles-traduction.mjs
+public/moteurs/traduction/fr-en
+public/moteurs/traduction/en-fr

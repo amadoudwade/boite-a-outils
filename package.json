@@ -1,0 +1,34 @@
+{
+  "name": "boite-a-outils",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "essai": "NEXT_PUBLIC_SUGGESTIONS=essai next dev",
+    "build": "next build && node outillage/politique.mjs",
+    "verifier": "tsc --noEmit",
+    "en-ligne": "bash outillage/mettre-en-ligne.sh",
+    "sauvegarde": "bash outillage/sauvegarder.sh"
+  },
+  "dependencies": {
+    "@fontsource-variable/hanken-grotesk": "^6.0.1",
+    "@fontsource-variable/ysabeau-office": "^6.0.1",
+    "@pdf-lib/fontkit": "^1.1.1",
+    "docx-preview": "^0.4.1",
+    "jszip": "^3.10.2",
+    "motion": "^15.0.3",
+    "next": "^16.5.3",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}

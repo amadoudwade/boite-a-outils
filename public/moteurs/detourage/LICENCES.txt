@@ -1,0 +1,8 @@
+Moteur de détourage de « La gare des outils ».
+
+ort.js, ort.bin : ONNX Runtime Web 1.31.1, Microsoft, licence MIT. https://github.com/microsoft/onnxruntime
+personne.bin : MODNet (portraits), Ke et coll., licence Apache 2.0. https://github.com/ZHKKKe/MODNet
+  Conversion ONNX : https://github.com/yakhyo/modnet (Apache 2.0). Poids réduits à 8 bits, puis compressés.
+objet.bin : U²-Netp, Qin et coll., licence Apache 2.0. https://github.com/xuebinqin/U-2-Net
+  Poids réduits à 16 bits, puis compressés.
+Les fichiers .bin sont compressés en gzip.

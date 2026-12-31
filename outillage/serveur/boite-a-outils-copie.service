@@ -1,0 +1,8 @@
+[Unit]
+Description=Boîte à outils : copie de la base
+
+[Service]
+Type=oneshot
+User=boite_a_outils
+UMask=0077
+ExecStart=/bin/sh -c 'pg_dump -Fc boite_a_outils > /var/backups/boite-a-outils/base-$$(date +%%F).dump && ls -1 /var/backups/boite-a-outils/base-*.dump | head -n -8 | xargs -r rm -f'

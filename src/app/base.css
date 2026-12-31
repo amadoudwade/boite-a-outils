@@ -1,0 +1,58 @@
+/* Couleurs, lettres et éléments communs. 60 % de fonds neutres, 30 % de surfaces et de texte, 10 % de bleu ;
+   le vert, le jaune et le rouge n'apparaissent que par petites touches. */
+:root {
+  --bleu: #2563eb; --bleu-fort: #1d4ed8; --vert: #0b9a55; --jaune: #f7c325; --rouge: #dc2f2f;
+  --lettres: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", system-ui, sans-serif; --corps: "Inter Variable", Inter, system-ui, sans-serif;
+  --marge: max(clamp(1.15rem, 4.6vw, 4.5rem), calc((100vw - 78rem) / 2)); --rayon: 1.15rem; --air: clamp(5.5rem, 11vw, 10rem);
+  --vif: cubic-bezier(.2, .8, .2, 1);
+}
+:root, :root[data-mode="clair"] {
+  color-scheme: light; --fond: #f7f9fc; --fond2: #eef2f8; --surface: #fff; --surface2: #f1f5fb; --bord: #e0e7f0; --bord2: #c9d4e3; --texte: #0f172a; --doux: #475569; --accent: #1d4ed8; --accent-fond: #e6eefe; --bon: #0a7a45; --point: #d5dde9;
+  --chiffre: #7a8ca8; --ville1: #e6ecf5; --ville2: #d8e1ee; --bitume: #334155; --bitume2: #1e293b; --ombre: 0 1px 2px rgb(15 23 42 / .05), 0 12px 32px -12px rgb(15 23 42 / .14); --ombre2: 0 30px 70px -28px rgb(15 23 42 / .34);
+  /* L'aube : le dégradé jaune, orange et corail, sur 10 à 15 % de la page au plus.
+     « --aube » est le dégradé tel quel, « --aube-voile » le même éclairci pour les grandes surfaces. */
+  --aube: linear-gradient(118deg, #ffcb06, #ffa31a 34%, #fe6936 70%, #fe2f53); --aube-voile: linear-gradient(118deg, #ffeebf, #ffdfbb 34%, #ffd2ba 70%, #ffcbbf);
+}
+:root[data-mode="sombre"] {
+  color-scheme: dark; --fond: #0b0f14; --fond2: #10161d; --surface: #151d27; --surface2: #1b2531; --bord: #24303d; --bord2: #36465a; --texte: #e8edf3; --doux: #9aa7b6; --accent: #8bb8ff; --accent-fond: #16253f; --bon: #4cd790; --point: #1c2632;
+  --chiffre: #5a6b84; --ville1: #121a23; --ville2: #1a2430; --bitume: #1a222d; --bitume2: #131a23; --ombre: 0 1px 2px rgb(0 0 0 / .3), 0 14px 34px -14px rgb(0 0 0 / .6); --ombre2: 0 30px 70px -24px rgb(0 0 0 / .8);
+  /* L'heure bleue : la nuit qui tombe sur l'océan, dans la famille du bleu d'accent. Elle remplace l'orange du mode clair. */
+  --aube: linear-gradient(118deg, #0f3f52, #154b7c 36%, #1b4f9d 72%, #2256b4); --aube-voile: linear-gradient(118deg, #0c1f2a, #0e2539 36%, #112c4e 72%, #15325f);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 5.5rem; background: var(--fond); }
+html:has(dialog[open]) { overflow: hidden; }
+body { margin: 0; background: var(--fond); color: var(--texte); font: 400 1.0625rem/1.65 var(--corps); overflow-x: clip; -webkit-tap-highlight-color: transparent; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: var(--lettres); font-weight: 800; margin: 0; line-height: 1.08; letter-spacing: -.028em; text-wrap: balance; }
+h2 { font-size: clamp(2.2rem, 5vw, 4rem); letter-spacing: -.038em; line-height: 1.02; }
+p { margin: 0; text-wrap: pretty; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; }
+img, svg, video, canvas { display: block; max-width: 100%; } img { height: auto; }
+a { color: inherit; }
+dialog:focus-visible { outline: none; }
+::selection { background: var(--bleu); color: #fff; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: .5rem; }
+.masque { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.evitement { position: fixed; left: 1rem; top: -5rem; z-index: 100; background: var(--texte); color: var(--fond); padding: .8rem 1.1rem; border-radius: .7rem; } .evitement:focus { top: 1rem; }
+.ico { flex: none; }
+.ile { display: contents; }
+main > section, main > .ile > section { position: relative; padding: var(--air) var(--marge) 0; }
+.chapo { color: var(--doux); font-size: clamp(1.08rem, 1.5vw, 1.25rem); max-width: 40rem; margin-top: 1.3rem; }
+
+/* Boutons */
+.bouton { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; min-height: 3rem; padding: .7rem 1.35rem; border-radius: 99rem; border: 1px solid var(--bord2); background: var(--surface); color: var(--texte); font: 650 1rem/1.1 var(--corps); text-decoration: none; transition: background-color .2s, border-color .2s, color .2s, transform .25s var(--vif), box-shadow .25s; }
+.bouton:hover { border-color: var(--accent); color: var(--accent); } .bouton:active { transform: scale(.97); }
+.bouton .ico { transition: transform .3s var(--vif); } .bouton:hover .ico.va, .bouton:hover > .ico:last-child { transform: translateX(3px); }
+.bouton.plein, .bouton.jaune { background: var(--bleu); border-color: var(--bleu); color: #fff; box-shadow: 0 10px 24px -12px rgb(37 99 235 / .8); } .bouton.plein:hover, .bouton.jaune:hover { background: var(--bleu-fort); border-color: var(--bleu-fort); color: #fff; }
+.bouton.petit { min-height: 2.6rem; padding: .5rem 1.05rem; font-size: .95rem; } .bouton.retour { min-height: 2.75rem; padding-left: .9rem; margin-bottom: clamp(1.4rem, 3vw, 2.2rem); } .bouton.retour:hover .miroir { translate: -3px 0; } .retour .miroir { transition: translate .3s var(--vif); }
+.bouton:disabled { opacity: .45; cursor: not-allowed; transform: none; }
+.rond { width: 2.75rem; height: 2.75rem; display: grid; place-items: center; border-radius: 50%; border: 1px solid var(--bord); background: var(--surface); color: var(--texte); padding: 0; text-decoration: none; transition: border-color .2s, color .2s; } .rond:hover { border-color: var(--accent); color: var(--accent); } .rond:disabled { opacity: .4; }
+.bientot { cursor: default; } .bientot small { font-weight: 500; color: var(--doux); font-size: .82em; } .bientot.bouton:hover { color: var(--texte); border-color: var(--bord2); }
+.lien { color: var(--accent); font-weight: 600; text-decoration-thickness: 1px; text-underline-offset: .25em; }
+.puce { display: inline-flex; align-items: center; gap: .5rem; border: 1px solid var(--bord); background: var(--surface); border-radius: 99rem; padding: .34rem .85rem; font-size: .92rem; font-weight: 550; line-height: 1.35; }
+.puce i { width: .5rem; height: .5rem; border-radius: 50%; background: var(--vert); flex: none; box-shadow: 0 0 0 .22rem color-mix(in srgb, var(--vert) 22%, transparent); }
+ .puce.autre i { background: var(--accent); box-shadow: 0 0 0 .22rem color-mix(in srgb, var(--accent) 20%, transparent); }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .35s; }

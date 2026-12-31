@@ -1,0 +1,26 @@
+[Unit]
+Description=Boîte à outils : suggestions
+After=network-online.target postgresql.service
+Wants=network-online.target
+
+[Service]
+User=boite_a_outils
+WorkingDirectory=/opt/boite-a-outils/actuel
+EnvironmentFile=/etc/boite-a-outils.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/env node serveur.mjs
+Restart=always
+RestartSec=3
+MemoryMax=300M
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+CapabilityBoundingSet=
+
+[Install]
+WantedBy=multi-user.target

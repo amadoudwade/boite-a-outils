@@ -1,0 +1,9 @@
+[Unit]
+Description=Boîte à outils : copie de la base chaque semaine
+
+[Timer]
+OnCalendar=Sun 02:30
+Persistent=true
+
+[Install]
+WantedBy=timers.target

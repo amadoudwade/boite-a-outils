@@ -1,0 +1,5 @@
+Lecture de texte dans les images de « La gare des outils ».
+
+tesseract.js, worker.min.js : Tesseract.js 7.0.0, licence Apache 2.0. https://github.com/naptha/tesseract.js
+tesseract-core-simd-lstm.wasm.js : Tesseract.js-core 7.0.0, licence Apache 2.0. https://github.com/naptha/tesseract.js-core
+fra.traineddata.gz, eng.traineddata.gz : données de langue de Tesseract, licence Apache 2.0. https://github.com/tesseract-ocr/tessdata_best
