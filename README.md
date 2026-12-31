@@ -1,6 +1,6 @@
 # Boîte à outils
 
-Trente-deux outils du quotidien sur une seule page : fusionner un PDF, traduire un contrat, signer, chiffrer, convertir. Sans compte, et sans jamais envoyer un document.
+Trente-trois outils du quotidien sur une seule page : fusionner un PDF, traduire un contrat, signer, chiffrer, convertir. Sans compte, et sans jamais envoyer un document.
 
 Conçue et développée par **Amadou Doudou Wade**, coordonnateur IT et développeur full stack à Dakar. La plateforme d'origine est en service depuis décembre 2026 dans un groupe de plusieurs filiales. Ce dépôt en est la version publique : le nom, le logo, les suggestions et les chiffres montrés sont fictifs.
 
@@ -10,7 +10,7 @@ Conçue et développée par **Amadou Doudou Wade**, coordonnateur IT et dévelop
 
 ## Ce qu'elle fait
 
-- **Documents PDF** : convertir vers Word, Excel et PowerPoint et retour, fusionner, organiser, rogner, comparer, remplir un formulaire, protéger, réparer, censurer.
+- **Documents PDF** : convertir vers Word, Excel et PowerPoint et retour, fusionner, organiser, redresser un scan de travers, rogner, comparer, remplir un formulaire, protéger, réparer, censurer.
 - **Traduire** : PDF, Word, Excel, PowerPoint et images, entre le français et l'anglais, en gardant la mise en page.
 - **Vie de bureau** : signature, factures en francs CFA, devises, QR code, lecture de livres à l'écran ou à voix haute, heures de prière.
 - **Images et sécurité** : enlever un fond, lire le texte d'une photo, chiffrer un fichier, repérer un lien douteux.

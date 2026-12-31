@@ -1,6 +1,6 @@
 import { l, type L } from "./langue";
 
-export type IdOutil = "qr" | "fusion" | "images-pdf" | "extraire" | "numeroter" | "compresser" | "recadrer" | "signature" | "motdepasse" | "texte" | "chiffrer" | "connexion" | "cahier" | "monnaie" | "devises" | "prudence" | "telephone" | "pdf-word" | "modifier" | "compresser-pdf" | "pdf-images" | "detourage" | "image-texte" | "facture" | "priere" | "organiser" | "entete" | "proteger" | "comparer" | "formulaire" | "lire" | "traduire";
+export type IdOutil = "qr" | "fusion" | "images-pdf" | "extraire" | "numeroter" | "compresser" | "recadrer" | "signature" | "motdepasse" | "texte" | "chiffrer" | "connexion" | "cahier" | "monnaie" | "devises" | "prudence" | "telephone" | "pdf-word" | "modifier" | "compresser-pdf" | "pdf-images" | "detourage" | "image-texte" | "facture" | "priere" | "organiser" | "entete" | "proteger" | "comparer" | "formulaire" | "lire" | "traduire" | "redresser";
 export type Outil = { id: IdOutil; f: string; icone: string; nom: L; phrase: L };
 export const quais: { id: string; nom: L; mot: L }[] = [
   { id: "pdf", nom: l("Documents PDF", "PDF documents"), mot: l("Convertir, corriger, alléger, assembler.", "Convert, edit, compress, assemble.") },
@@ -21,6 +21,7 @@ export const outils: Outil[] = [
   { id: "modifier", f: "pdf", icone: "retouche", nom: l("Modifier un PDF", "Edit a PDF"), phrase: l("Changer le texte, déplacer une image, surligner ou censurer.", "Change text, move an image, highlight or redact.") },
   { id: "entete", f: "pdf", icone: "entete", nom: l("En-tête et pied de page", "Header and footer"), phrase: l("Poser votre logo, vos coordonnées ou une image en haut et en bas d'un PDF, d'un Word ou d'un Excel.", "Add your logo, contact details or an image at the top and bottom of a PDF, Word or Excel file.") },
   { id: "organiser", f: "pdf", icone: "pages", nom: l("Organiser un PDF", "Organise a PDF"), phrase: l("Déplacer, tourner, rogner ou supprimer des pages, réunir des fichiers.", "Move, rotate, crop or delete pages, combine files.") },
+  { id: "redresser", f: "pdf", icone: "aplomb", nom: l("Redresser un PDF", "Straighten a PDF"), phrase: l("Remettre droites les pages scannées de travers.", "Level pages that were scanned at an angle.") },
   { id: "compresser-pdf", f: "pdf", icone: "plume", nom: l("Alléger ou réparer un PDF", "Compress or repair a PDF"), phrase: l("Le passer sous 1, 2 ou 5 Mo, ou sauver un fichier abîmé.", "Bring it under 1, 2 or 5 MB, or rescue a damaged file.") },
   { id: "fusion", f: "pdf", icone: "couches", nom: l("Fusionner des PDF", "Merge PDFs"), phrase: l("Réunir plusieurs fichiers en un seul, dans l'ordre choisi.", "Combine several files into one, in the order you choose.") },
   { id: "images-pdf", f: "pdf", icone: "image", nom: l("Numériser, images en PDF", "Scan, images to PDF"), phrase: l("Photographier un papier, le redresser et en faire un PDF.", "Photograph a paper, straighten it and make a PDF.") },
